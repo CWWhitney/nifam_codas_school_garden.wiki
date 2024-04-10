@@ -1,1 +1,1 @@
--
+One of the greatest influences on teaching quality is the teacher capacity. 
