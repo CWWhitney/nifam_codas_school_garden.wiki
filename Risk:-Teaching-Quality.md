@@ -1,1 +1,3 @@
-One of the greatest influences on teaching quality is the teacher capacity. 
+One of the greatest influences on teaching quality is the [teacher capacity](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/Benefit:-Teacher-Capacity). Without proper training, motivation or support, teachers do not have the capacity required to implement a school garden and weave it into the curriculum so the students gain the desired benefits ([2](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/References)) and the quality of teaching will decrease as a result of teachers being overburdened. 
+
+The teaching quality is one of the greatest influencing factors in [education effectiveness](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/Benefit:-Education-effectiveness). 
