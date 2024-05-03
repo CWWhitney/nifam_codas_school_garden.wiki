@@ -21,7 +21,21 @@ on Students in Primary School. In: Proceeding International Conference on Cultur
    
 11. Oplatka I, Nuphar I. The Components and Determinants of School Reputation: Insights from Parents’ Voices. Education and Safety. 2012 Jan;30(1):37–52.
 
-12. Poole M. Growing STEM Education on the Playground: A Case Study of the Factors That Influence Teachers’ Use of School Gardens. Dissertations and Theses. 2016;2723.
+12. Ohly H. A systematic review of the health and well-being impacts of school gardening: synthesis of quantitative and qualitative evidence. BMC Public Health [Internet]. 2016 Mar 25; Available from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4807565/
+  
+13. Murakami T, Bungum T. Educators’ Perceptions Associated with School Garden Programs in Clark County, Nevada: Practices, Resources, Benefits and Barriers. Journal of Nutrition and Food Sciences. 2016;6(2).
+   
+14. Poole M. Growing STEM Education on the Playground: A Case Study of the Factors That Influence Teachers’ Use of School Gardens. Dissertations and Theses. 2016;2723.
+
+15. Feille K. Getting outside: The teacher’s experience of learning to use the school-yard as an integrated tool for elementary teaching. Electronic Journal of Science Education. 2013;17(3).
+
+16. Rich H, Ardoin NM. Teacher and Administrator Perceptions of School Gardens in Cape Town, South Africa. Children, Youth and Environments. 2014;24(3):58–79.
+   
+
+
+   
+
+
    
 
 
