@@ -1,3 +1,6 @@
- 
+Overall, teachers have a very positive view of the benefits of school gardens for students, the school and the community. Unfortunately, there are many barriers and challenges that complicate this perception a bit. There is a large difference between the way school administrators perceive the garden and the way teachers do. This is likely due to the fact that the teachers are the ones who are often faced with the responsibility of garden labor and curriculum integration on top of their already very busy schedules, and this often without an increase in salary. 
+
+The support of parent volunteers, school administrators and garden coordinators is shown to have a large impact on improving the teacher's perception of the garden (12). With more time and support, the teacher is not only able to, but often excited and motivated to incorporate the garden into their curriculum, increasing their [capacity](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/Benefit:-Teacher-Capacity) and, thus, improving [education effectiveness](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/Benefit:-Education-Effectiveness).
+
 
 Students who are more engaged in the gardens are more likely to be engaged in school, thus having a positive influence on their academic achievement. 
