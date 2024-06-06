@@ -32,6 +32,14 @@ on Students in Primary School. In: Proceeding International Conference on Cultur
 16. Rich H, Ardoin NM. Teacher and Administrator Perceptions of School Gardens in Cape Town, South Africa. Children, Youth and Environments. 2014;24(3):58–79.
  
 17. Duncan MJ, Eyre E, Bryant E, Clarke N, Birch S, Staples V, et al. The impact of a school-based gardening intervention on intentions and behaviour related to fruit and vegetable consumption in children. J Health Psychol [Internet]. 2015 Jun 1 [cited 2024 Jun 6];20(6):765–73. Available from: https://doi.org/10.1177/1359105315573445
+
+18. Holloway TP, Dalton L, Hughes R, Jayasinghe S, Patterson KAE, Murray S, et al. School Gardening and Health and Well-Being of School-Aged Children: A Realist Synthesis. Nutrients. 2023 Feb 27;15(5):1190.
+   
+19. Wells NM, Meyers BM, Todd LE, Henderson CR, Barale K, Gaolach B, et al. The carry-over effects of school gardens on fruit and vegetable availability at home: A randomized controlled trial with low-income elementary schools. Preventive Medicine [Internet]. 2018 Jul 1;112:152–9. Available from: https://www.sciencedirect.com/science/article/pii/S0091743518301117
+  
+
+
+
   
 
 
