@@ -30,7 +30,11 @@ on Students in Primary School. In: Proceeding International Conference on Cultur
 15. Feille K. Getting outside: The teacher’s experience of learning to use the school-yard as an integrated tool for elementary teaching. Electronic Journal of Science Education. 2013;17(3).
 
 16. Rich H, Ardoin NM. Teacher and Administrator Perceptions of School Gardens in Cape Town, South Africa. Children, Youth and Environments. 2014;24(3):58–79.
-   
+ 
+17. Duncan MJ, Eyre E, Bryant E, Clarke N, Birch S, Staples V, et al. The impact of a school-based gardening intervention on intentions and behaviour related to fruit and vegetable consumption in children. J Health Psychol [Internet]. 2015 Jun 1 [cited 2024 Jun 6];20(6):765–73. Available from: https://doi.org/10.1177/1359105315573445
+  
+
+
 
 
    
