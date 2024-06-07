@@ -6,4 +6,4 @@ The support of parent volunteers, school administrators and garden coordinators 
 
 When parents have a positive perception of the garden, they will be more likely to volunteer and participate in the implementation and maintenance of the garden ([20](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/x-References)). They are also more likely to talk about it, thus increasing awareness and the possibility of recruiting other volunteers. 
 
-The greater community (meaning people who are not directly related to the school) is more likely to participate in the garden if they have a positive perception of it. This can result from a personal interest in gardening or science and/or positive experiences with gardening.
+The greater community (meaning those who are not directly related to the school) is more likely to get involved in the garden if they have a positive perception of it ([20](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/x-References)). This can result from a personal interest in gardening or science and/or positive experiences with gardening.
