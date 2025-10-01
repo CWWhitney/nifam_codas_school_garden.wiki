@@ -1,1 +1,3 @@
--
+[Teaching quality](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/Risk:-Teaching-Quality) and [perception of students, teachers and community](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/Risk:-Student,-teacher-and-community-perception) both play a large role on the school reputation [(8)](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/x-References). The barriers to both of these factors, thus indirectly influence the school reputation.
+
+The school reputation also strongly influences the ability of a school to [attract students and funding](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/Benefit:-Attract-students-&-funding) [(8)](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/x-References). 
