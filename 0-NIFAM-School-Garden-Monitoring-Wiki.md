@@ -1,10 +1,10 @@
+Version 1 (V1) of the CODAS school garden model.
 
 <img width="960" height="540" alt="Conceptual map School gardens" src="https://github.com/user-attachments/assets/0e1d745e-7658-4fc1-8489-0187e519438e" />
 
-Intro to monitoring:
+Monitoring this model to validate and update the variables and causal relationships based on the current knowledge state. 
 - Objective: Collect data and information to inform the variables (risks, benefits, costs)
-- Overview of methodology
-- Description of each variable including literature citations from review
+- Methodology: We will perform a brief literature search for each variable and causal relationship and track it in this wiki. This will highlight surprising or conflicting information not yet accounted for in V1 of the model. Information collected in the literature review along with value of information (VoI) of each variable will help us determine on which variables to focus our monitoring efforts. 
 
 
 
