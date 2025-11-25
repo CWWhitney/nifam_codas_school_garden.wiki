@@ -2,6 +2,7 @@ Teachers with a positive attitude towards teaching science and that have chosen 
 
 However, the skills required to successfully implement a school garden and incorporate the garden into school curriculum is perhaps outside of the teacher's existing skill set. The intensive training and additional work required can, therefore, result in a heavy burden on teachers ([1](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/x-References)), which may reduce [teacher efficacy](https://github.com/CWWhitney/nifam_codas_school_garden/wiki/Benefit:-Teacher-Efficacy). 
 
+
 ### v2 Addition: Teacher Motivation
 One of the project managers mentioned the importance of internal support from school staff:
 “Especially in public schools, the principal and teacher motivation are the most important”
