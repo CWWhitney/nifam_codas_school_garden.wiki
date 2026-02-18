@@ -3,6 +3,7 @@ Welcome to the nifam_codas_school_garden wiki!
 
 
 <img width="960" height="540" alt="Conceptual map School gardens" src="https://github.com/user-attachments/assets/0e1d745e-7658-4fc1-8489-0187e519438e" />
+
 **Version 1 (v2) of the CODAS school garden model.**
 
 Monitoring processes are being carried out to validate and update the variables and causal relationships based on the current knowledge state. 
