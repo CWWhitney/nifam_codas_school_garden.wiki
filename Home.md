@@ -11,6 +11,6 @@ Monitoring processes are being carried out to validate and update the variables 
 
 
 ***
+![CODAS Model and update](https://github.com/user-attachments/assets/6339bcf1-ae7c-48e9-92b7-5c8a95b2e2a6)
 
-![alt](url)
 Version 2 (v2) of the CODAS school garden model.
