@@ -14,3 +14,5 @@ Monitoring processes are being carried out to validate and update the variables 
 ![CODAS Model and update](https://github.com/user-attachments/assets/6339bcf1-ae7c-48e9-92b7-5c8a95b2e2a6)
 
 Version 2 (v2) of the CODAS school garden model.
+
+This updated model (v2) includes new risks, benefits, and relationships identified by new information collected from the literature search, Expert Knowledge Elicitation, direct observations, and findings from the launch of the school garden pilot project. Items from v1 of the model are shaded, allowing new items to be clearly identified. Each benefit, risk and outcome in this conceptual model represents a consolidation of the various variables in the quantitative model. 
